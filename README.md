@@ -24,4 +24,4 @@ I enjoy building things, learning new technologies, and exploring DevOps and web
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sinalimarasingheuni01@gmail.com)
 
 ---
-⭐ Thanks for visiting my profile!
+⭐❤️ Thanks for visiting my profile!
